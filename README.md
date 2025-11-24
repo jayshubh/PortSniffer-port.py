@@ -274,12 +274,7 @@ st.markdown(
             color: #fff;
             text-decoration: underline;
         }
-    </style>
-    <div class="footer">
-        Developed by Yuvraj Tyagi.
-         <a href="https://github.com/LuciferJennifer07" target="_blank">Yuvraj Tyagi</a> | 
-        <a href="https://in.linkedin.com/in/yuvraj-tyagi-486a0b306" target="_blank">LinkedIn</a> | 
-        Contact: <a href="mailto:yuvrajtyagi34@gmail.com">yuvrajtyagi34@gmail.com</a>
+  
     </div>
     """,
     unsafe_allow_html=True
